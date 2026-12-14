@@ -6,6 +6,8 @@
 
 A tiny Python program that writes one honest excuse for missing a deadline to `/output/entry.txt`.
 
+Bounty: https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268
+
 ## Run it
 
 ```sh
